@@ -1,9 +1,9 @@
 {
-  "versionName": "1.0.20",
-  "versionCode": 80,
+  "versionName": "1.0.21",
+  "versionCode": 81,
   "publishedAt": "2026-12-10",
-  "size": 36977021,
-  "md5": "db56848bffeffec9f7481a6864250e90",
-  "apk": "https://github.com/gslncxyzmp4/mazda-carkit-release/releases/download/v1.0.20/MazdaCtrl_1.0.20.apk",
-  "notes": "1. 修复深色模式下小组件油量仍显示不全：深色主题走的是另一套夜间布局，上次只改了浅色那套，漏了它\n2. 现在浅色/深色 × Android 8 以上/以下，四种组合的布局全部统一：续航与油量分两行显示\n3. 文字区按 1.3:1 占宽，车图自动让位；Android 8 以上按可用宽度自动缩放字号（8.5–15sp）\n4. 除小组件外无任何改动，主界面、按钮、3D 车图保持原样"
+  "size": 36977020,
+  "md5": "0fa6ebb8f52bca7524eb299ca3543f7f",
+  "apk": "https://github.com/gslncxyzmp4/mazda-carkit-release/releases/download/v1.0.21/MazdaCtrl_1.0.21.apk",
+  "notes": "1. 小组件油量行改回单行：续航与油量用「·」连在一行，去掉后面多余的「油量 / L」标签\n2. 文字区与车图按 1.3:1 分配宽度，车图让位，整句不再被截断\n3. 字号随可用宽度自动缩放（Android 8 以上 9–16sp）：宽就大、窄就缩，不再硬裁\n4. 浅色、深色两套布局同步调整，深色模式不再显示旧样式\n5. 除小组件油量行外无任何改动"
 }
