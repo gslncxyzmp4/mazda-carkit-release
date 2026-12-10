@@ -1,8 +1,9 @@
 {
-  "versionName": "1.0.17",
-  "versionCode": 77,
+  "versionName": "1.0.18",
+  "versionCode": 78,
   "publishedAt": "2026-12-10",
-  "size": 37649385,
-  "apk": "https://github.com/gslncxyzmp4/mazda-carkit-release/releases/download/v1.0.17/mazda-carkit-v1.0.17.apk",
-  "notes": "1. 车辆状态二级页可一滑到底，最后几行不再被底部标签栏遮挡\n2. 新增「退出登录」（设置 → 账号与车辆 → 底部），退出后清除 token/手机号/密码，不会被静默登回\n3. 输入框全部可正常输入，密码框打字不再卡顿\n4. 长按启动 = 启动 + 自动解锁"
+  "size": 37657577,
+  "md5": "ed6b812b1a7bd413908564bbc28f7960",
+  "apk": "https://github.com/gslncxyzmp4/mazda-carkit-release/releases/download/v1.0.18/mazda-carkit-v1.0.18.apk",
+  "notes": "1. 熄火改为按住中间圆 2 秒：红色进度环走满才下发，松手或滑走立即取消\n2. 长按启动（4 秒）与按住熄火（2 秒）时，手指抖动容差由 10px 放宽到 24px，不再白按\n3. 修复按住后滑出圆圈取消不了、可能误启动的问题\n4. 修复「车启动后点击屏幕任意位置可能自己熄火」\n5. 删除「熄火」快捷磁贴；关闭对外广播接收器，第三方 App 无法再发广播控车\n6. 修复后备箱撞忙重试导致「开了又自己关」\n7. 新增「检查更新」：设置 → 应用信息 → 检查更新，自动比对版本并下载"
 }
