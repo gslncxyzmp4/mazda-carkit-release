@@ -1,9 +1,9 @@
 {
-  "versionName": "1.0.18",
-  "versionCode": 78,
+  "versionName": "1.0.19",
+  "versionCode": 79,
   "publishedAt": "2026-12-10",
-  "size": 37657577,
-  "md5": "ed6b812b1a7bd413908564bbc28f7960",
-  "apk": "https://github.com/gslncxyzmp4/mazda-carkit-release/releases/download/v1.0.18/MazdaCtrl_1.0.18.apk",
-  "notes": "1. 熄火改为按住中间圆 2 秒：红色进度环走满才下发，松手或滑走立即取消\n2. 长按启动（4 秒）与按住熄火（2 秒）时，手指抖动容差由 10px 放宽到 24px，不再白按\n3. 修复按住后滑出圆圈取消不了、可能误启动的问题\n4. 修复「车启动后点击屏幕任意位置可能自己熄火」\n5. 删除「熄火」快捷磁贴；关闭对外广播接收器，第三方 App 无法再发广播控车\n6. 修复后备箱撞忙重试导致「开了又自己关」\n7. 新增「检查更新」：设置 → 应用信息 → 检查更新，自动比对版本并下载"
+  "size": 36976941,
+  "md5": "ff08f9dc2a8df9908f5bf244c5143a86",
+  "apk": "https://github.com/gslncxyzmp4/mazda-carkit-release/releases/download/v1.0.19/MazdaCtrl_1.0.19.apk",
+  "notes": "1. 桌面小组件油量改为自适应：拆成「续航约 443km」「油量 31L」两行显示，不再被截断\n2. 删除冗余的「油量 / L」标签，文字区与车图按 1.3:1 分配宽度，窄屏时车图自动让位\n3. 字号调为 12.5sp，Android 8 以上按可用宽度自动缩放（8.5–15sp），最多两行，先缩字号再折行\n4. 解决 OPPO、小米等桌面网格较密机型小组件显示不全、文字被裁的问题\n5. 主界面布局、按钮位置、3D 车图均未改动"
 }
