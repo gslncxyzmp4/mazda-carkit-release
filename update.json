@@ -1,9 +1,9 @@
 {
-  "versionName": "1.0.22",
-  "versionCode": 82,
-  "publishedAt": "2026-12-10",
+  "versionName": "1.0.23",
+  "versionCode": 83,
+  "publishedAt": "2026-12-11",
   "size": 36976865,
-  "md5": "6781e06a4817b4fbe04478f915ce3ac7",
-  "apk": "https://github.com/gslncxyzmp4/mazda-carkit-release/releases/download/v1.0.22/MazdaCtrl_1.0.22.apk",
-  "notes": "1. 桌面小组件恢复简洁样式：去掉「油量 / L」标签，续航与油量单行显示，浅色、深色两套布局保持一致\n2. 打开 App（点图标或点小组件）时自动检查更新，有新版本直接弹窗，不用再手动点「检查更新」"
+  "md5": "e713086bb368bf4e8517ec597e0cf18f",
+  "apk": "https://github.com/gslncxyzmp4/mazda-carkit-release/releases/download/v1.0.23/MazdaCtrl_1.0.23.apk",
+  "notes": "1. 修复顶部状态栏时间、网络、档位、续航挤在一起互相压字，车名不再被截断；\n2. 修复切换内置照片或相册车模时提示条压住底部按键，天气图标不再显示成白方块。"
 }
