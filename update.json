@@ -1,9 +1,9 @@
 {
-  "versionName": "1.0.24",
-  "versionCode": 84,
+  "versionName": "1.0.25",
+  "versionCode": 85,
   "publishedAt": "2026-12-11",
-  "size": 36980961,
-  "md5": "bb048962cde23083ecb0197b2ede9a51",
-  "apk": "https://github.com/gslncxyzmp4/mazda-carkit-release/releases/download/v1.0.24/MazdaCtrl_1.0.24.apk",
-  "notes": "1. 修复远程启动后「车辆状态」页发动机仍显示熄火，改按云端真实值判断，页面底部可展开查看原始数据；\n2. 修复 3D 车模一键升/降窗后玻璃自动弹回，阿特兹、昂克赛拉、CX-5、CX-4 四车型同步保持。"
+  "size": 36981052,
+  "md5": "af95a987888c287c4dd99c2a8c1d60a4",
+  "apk": "https://github.com/gslncxyzmp4/mazda-carkit-release/releases/download/v1.0.25/MazdaCtrl_1.0.25.apk",
+  "notes": "修复 3D 车模自动旋转开关状态不同步：划掉重进后车模会自己转、开关显示与实际不一致的问题。"
 }
