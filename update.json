@@ -1,9 +1,9 @@
 {
-  "versionName": "1.0.26",
-  "versionCode": 86,
-  "publishedAt": "2026-12-11",
-  "size": 36985147,
-  "md5": "928a0b5e5e84d6bb1bacb12500723718",
-  "apk": "https://github.com/gslncxyzmp4/mazda-carkit-release/releases/download/v1.0.26/MazdaCtrl_1.0.26.apk",
-  "notes": "修复登录后云端车型不自动切换 3D 模型的问题。"
+  "versionName": "1.1",
+  "versionCode": 89,
+  "publishedAt": "2026-12-12",
+  "size": 36985149,
+  "md5": "0292ab8d7506238c9ab8103b3bbe028b",
+  "apk": "https://github.com/gslncxyzmp4/mazda-carkit-release/releases/download/v1.1/MazdaCtrl_1.1.apk",
+  "notes": "1. 修复启动时先闪出静态车图、再切到 3D 模型的问题\n2. 修复设置页登录框输入账号密码时的卡顿问题"
 }
