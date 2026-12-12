@@ -5,5 +5,5 @@
   "size": 36985149,
   "md5": "0292ab8d7506238c9ab8103b3bbe028b",
   "apk": "https://github.com/gslncxyzmp4/mazda-carkit-release/releases/download/v1.1/MazdaCtrl_1.1.apk",
-  "notes": "1. 修复启动时先闪出静态车图、再切到 3D 模型的问题\n2. 修复设置页登录框输入账号密码时的卡顿问题"
+  "notes": "1. 修复启动时先闪出静态车图、再切到 3D 模型的问题\n2. 修复设置页登录框输入账号密码时的卡顿问题\n3. 修复从云端拉取车型后 3D 模型不适配的问题"
 }
