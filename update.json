@@ -1,9 +1,9 @@
 {
-  "versionName": "1.1",
-  "versionCode": 89,
+  "versionName": "1.2",
+  "versionCode": 90,
   "publishedAt": "2026-12-12",
-  "size": 36985149,
-  "md5": "0292ab8d7506238c9ab8103b3bbe028b",
-  "apk": "https://github.com/gslncxyzmp4/mazda-carkit-release/releases/download/v1.1/MazdaCtrl_1.1.apk",
-  "notes": "1. 修复启动时先闪出静态车图、再切到 3D 模型的问题\n2. 修复设置页登录框输入账号密码时的卡顿问题\n3. 修复从云端拉取车型后 3D 模型不适配的问题"
+  "size": 36989243,
+  "md5": "655c03110a2d3a10e7ec4e510b2b0750",
+  "apk": "https://github.com/gslncxyzmp4/mazda-carkit-release/releases/download/v1.2/MazdaCtrl_1.2.apk",
+  "notes": "1.2 更新内容\n· 修复百度导航点了没反应：旧代码调用了不存在的坐标转换函数，点击瞬间就中断\n· 高德、百度支持自选出行方式：驾车 / 步行 / 骑行 / 公交，选完会记住下次\n· 高德改用官方现行 amapuri://route/plan/ 协议，出行方式真正生效（旧协议只会按驾车算）\n· 修复车辆位置偏移约 200 米：服务端坐标按 WGS-84 统一转换后再上图、再导航\n· 修复页内链接被强制甩到系统浏览器的问题\n· 导航终点与地图车标使用同一份坐标，位置一致"
 }
