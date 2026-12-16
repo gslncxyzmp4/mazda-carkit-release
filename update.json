@@ -5,5 +5,5 @@
   "size": 40340370,
   "md5": "8273a3b0cc7bce02c37d35e51adb25f4",
   "apk": "https://github.com/gslncxyzmp4/mazda-carkit-release/releases/download/v1.5/MazdaCtrl_1.5.apk",
-  "notes": "v1.5: 源码同步\n\ndecoded/ + _toolchain/ + .github/workflows/ 一并同步，Actions 可云端构建"
+  "notes": "1. 车辆状态二级菜单恢复电压等参数查看"
 }
