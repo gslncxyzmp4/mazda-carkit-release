@@ -1,9 +1,9 @@
 {
-  "versionName": "1.4",
-  "versionCode": 93,
-  "publishedAt": "2026-12-15",
-  "size": 40340372,
-  "md5": "19f2d586c6dc299e7669ce6fc500b267",
-  "apk": "https://github.com/gslncxyzmp4/mazda-carkit-release/releases/download/v1.4/MazdaCtrl_1.4.apk",
-  "notes": "1. 新增「车辆状态」二级页面，增加档位与胎压数据的观测（含云端原始值）\n2. 修复 3D 车模车窗动画显示，车窗开关状态按原厂设定实现，开启/半开状态正确展示"
+  "versionName": "1.5",
+  "versionCode": 94,
+  "publishedAt": "2026-12-16",
+  "size": 40340370,
+  "md5": "7debeb0c9765f5017d29d7edd7f5c4b6",
+  "apk": "https://github.com/gslncxyzmp4/mazda-carkit-release/releases/download/v1.5/MazdaCtrl_1.5.apk",
+  "notes": "1. 车辆状态二级菜单恢复电压等参数查看"
 }
